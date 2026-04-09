@@ -35,3 +35,16 @@ spring:
   jackson:
     serialization:
       fail-on-empty-beans: false
+
+  # ✅ Keep this inside spring
+  openweather:
+    api:
+      key: 0b94c73d563e95b5036004909cb6895d
+
+# ✅ MOVE JWT OUTSIDE spring
+jwt:
+  secret: mySuperSecretKeyForJwtAuthentication1234567890
+  expiration-ms: 86400000
+
+api:
+  key: 9f8d7c6b5a4e3f2a1b0c9d8e7f6g5h4
